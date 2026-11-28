@@ -66,7 +66,7 @@ src/main/java/br/com/baozistore
 
 ```json
 POST /clientes
-{ "nome": "Joao1234567", "clienteDesde": "2026-11-28" }
+{ "nome": "JoãoPedro5403075", "clienteDesde": "2026-11-28" }
 
 POST /produtos
 { "nome": "Baozi de porco", "preco": 6.50, "estoque": true }
